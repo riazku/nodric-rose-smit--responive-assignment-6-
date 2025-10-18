@@ -387,7 +387,7 @@ footer .footer-item ul {
   text-align: justify;
 }
 
-/* ✅ Centered image with caption */
+/*Centered image with caption */
 .article-image {
   display: flex;
   flex-direction: column;
@@ -426,7 +426,7 @@ footer .footer-item ul {
 }
 
 .article-list ul li::before {
-  /* content: "◆"; */
+
   position: absolute;
   left: 0;
   color: #000;
@@ -490,7 +490,7 @@ footer .footer-item ul {
 /* --- Author Bio --- */
 .author-bio {
   display: flex;
-  align-items: center; /* ⬅️ was flex-start */
+  align-items: center; 
   gap: 15px;
   border-top: 1px solid #ddd;
   padding-top: 20px;
